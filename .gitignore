@@ -1,0 +1,10 @@
+# Ignore node modules
+node_modules/
+
+# Ignore build folders
+dist/
+frontend/dist/
+backend/dist/
+
+# Ignore environment files
+.env
